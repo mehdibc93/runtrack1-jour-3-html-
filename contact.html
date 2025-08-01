@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cybersecurity School - Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar custom" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="Accueil.html">
+      <img src="img/logo.png" alt="Logo">
+    </a>
+
+    <!-- Menu burger pour mobile -->
+    <a class="navbar-burger is-active" role="button" aria-label="menu" aria-expanded="false" data-target="navbarMenu">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+
+  <div id="navbarMenu" class="navbar-menu">
+    <div class="navbar-start">
+      <a href="Accueil.html" class="navbar-item is-active">Accueil</a>
+      <a href="qui somme nous.html" class="navbar-item">Qui sommes-nous</a>
+      <a href="coding-school.html" class="navbar-item">La coding school</a>
+      <a href="cyber-security-school.html" class="navbar-item">Cybersécurité</a>
+      <a href="ai-school.html" class="navbar-item">AI school</a>
+      <a href="executive-education.html" class="navbar-item">Education</a>
+      <a href="Innovation-Lab.html" class="navbar-item">Innovation lab</a>
+      <a href="contact.html" class="navbar-item">Contact</a>
+    </div>
+  </div>
+</nav>
+<!-- Fin Navbar -->
+
+<!-- Section Contact -->
+<section class="section">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-half">
+        <div class="box">
+          <h1 class="title is-4 has-text-centered">Contactez notre équipe Cybersécurité</h1>
+          <p class="has-text-centered mb-4">Des questions ? Un projet ? Écrivez-nous, nous vous répondrons rapidement.</p>
+
+          <div class="field">
+            <label class="label" for="nom">Nom complet</label>
+            <div class="control">
+              <input id="nom" class="input" type="text" placeholder="Jean Dupont" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label" for="email">Adresse email</label>
+            <div class="control has-icons-left">
+              <input id="email" class="input" type="email" placeholder="votre.email@exemple.com" />
+              <span class="icon is-small is-left">
+                <i class="fas fa-envelope"></i>
+              </span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label" for="sujet">Sujet de votre demande</label>
+            <div class="control">
+              <div class="select is-fullwidth">
+                <select id="sujet">
+                  <option disabled selected>Veuillez choisir</option>
+                  <option>Obtenir des informations</option>
+                  <option>Partenariat entreprise</option>
+                  <option>Problème de sécurité</option>
+                  <option>Autre</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label" for="message">Votre message</label>
+            <div class="control">
+              <textarea id="message" class="textarea" rows="5" placeholder="Décrivez votre besoin ou votre question..."></textarea>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="checkbox">
+              <input type="checkbox" />
+              J'accepte les <a href="#">conditions générales</a>
+            </label>
+          </div>
+
+          <div class="field">
+            <label class="label">Souhaitez-vous être recontacté ?</label>
+            <div class="control">
+              <label class="radio">
+                <input type="radio" name="recontact" />
+                Oui
+              </label>
+              <label class="radio">
+                <input type="radio" name="recontact" />
+                Non
+              </label>
+            </div>
+          </div>
+
+          <div class="field is-grouped is-grouped-centered mt-4">
+            <div class="control">
+              <button class="button is-link is-medium">Envoyer</button>
+            </div>
+            <div class="control">
+              <button class="button is-light is-medium" type="reset">Réinitialiser</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Fin Contact -->
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const burger = document.querySelector('.navbar-burger');
+    const menu = document.getElementById(burger.dataset.target || "navbarMenu");
+
+    burger.addEventListener('click', () => {
+      burger.classList.toggle('is-active');
+      menu.classList.toggle('is-active');
+    });
+  });
+</script>
+
+</body>
+</html>

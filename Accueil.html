@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>École La Plateforme</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css" />
+  <style>
+    .video-sec {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .video-sec video {
+      max-width: 100%;
+      width: 300px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    article {
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    article h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: #363636;
+    }
+
+    article p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar is-dark" role="navigation" aria-label="main navigation">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="Accueil.html">
+        <img src="img/logo.png" alt="Logo" />
+      </a>
+
+      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarMenu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+
+    <div id="navbarMenu" class="navbar-menu">
+      <div class="navbar-start">
+        <a href="Accueil.html" class="navbar-item is-active">Accueil</a>
+        <a href="qui somme nous.html" class="navbar-item">Qui sommes-nous</a>
+        <a href="coding-school.html" class="navbar-item">Coding School</a>
+        <a href="cyber-security-school.html" class="navbar-item">Cybersécurité</a>
+        <a href="ai-school.html" class="navbar-item">AI School</a>
+        <a href="executive-education.html" class="navbar-item">Formation Pro</a>
+        <a href="innovation-lab.html" class="navbar-item">Innovation Lab</a>
+        <a href="contact.html" class="navbar-item">Contact</a>
+      </div>
+    </div>
+  </nav>
+  <!-- Fin Navbar -->
+
+  <!-- Hero -->
+  <section class="hero is-primary is-small">
+    <div class="hero-body has-text-centered">
+      <h3 class="title is-3 mb-4">La Plateforme</h3>
+      <h5 class="subtitle is-4">
+        La Plateforme Marseille, une école et un lieu unique pour des formations d'excellence aux métiers du numérique.
+      </h5>
+    </div>
+  </section>
+
+  <hr />
+
+  <article>
+    <h3>Les dirigeants d'entreprise témoignent de leur intérêt pour La Plateforme</h3>
+    <p>
+      Découvrez ce que les grands acteurs de l’économie de la Métropole Aix-Marseille-Provence et de la French Tech pensent de La Plateforme.
+    </p>
+  </article>
+
+  <div class="video-sec">
+    <video controls>
+      <source src="video/movie.mp4" type="video/mp4" />
+      Votre navigateur ne supporte pas la vidéo.
+    </video>
+    <video controls>
+      <source src="video/people technology.mp4" type="video/mp4" />
+      Votre navigateur ne supporte pas la vidéo.
+    </video>
+    <video controls>
+      <source src="video/manjob.mp4" type="video/mp4" />
+      Votre navigateur ne supporte pas la vidéo.
+    </video>
+  </div>
+
+  <!-- Script menu burger -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const burger = document.querySelector('.navbar-burger');
+      const menu = document.getElementById(burger.dataset.target);
+
+      burger.addEventListener('click', () => {
+        burger.classList.toggle('is-active');
+        menu.classList.toggle('is-active');
+      });
+    });
+  </script>
+
+</body>
+</html>
+
+
+
+  </body>
+</html>

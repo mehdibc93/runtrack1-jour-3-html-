@@ -1,0 +1,288 @@
+/* style.css */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(90deg, #6366f1, #3b82f6);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: bold;
+}
+
+nav {
+  flex: 1;
+  text-align: right;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+.menu li a:hover {
+  opacity: 0.8;
+}
+
+/* Hamburger icon */
+.menu-icon {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: white;
+}
+
+/* Hidden checkbox for toggle */
+#menu-toggle {
+  display: none;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+    background-color: #3b82f6;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+    padding: 1rem 2rem;
+  }
+
+  #menu-toggle:checked + .menu-icon + nav .menu {
+    display: flex;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}
+
+.hero {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+
+/* styles.css */
+
+/* Navbar */
+.navbar.custom {
+  background-color: #1e3a8a; /* bleu foncé */
+}
+
+.navbar.custom .navbar-item,
+.navbar.custom .navbar-link {
+  color: white;
+  font-weight: 600;
+}
+
+.navbar.custom .navbar-item:hover,
+.navbar.custom .navbar-link:hover,
+.navbar.custom .navbar-item.is-active {
+  background-color: #3b82f6; /* bleu clair au survol */
+  color: white;
+}
+
+/* Burger menu bars color */
+.navbar-burger span {
+  background-color: white;
+}
+
+/* Hero */
+.hero.is-primary {
+  background-color: #3b82f6 !important; /* bleu clair */
+  color: white;
+}
+
+.hero.is-primary .title,
+.hero.is-primary .subtitle {
+  color: white;
+}
+
+/* Bouton dans Hero */
+.hero .button.is-light {
+  background-color: white;
+  color: #1e3a8a;
+  font-weight: 700;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.hero .button.is-light:hover {
+  background-color: #1e3a8a;
+  color: white;
+}
+
+/* Titres centraux */
+.title.is-4.has-text-centered,
+.title.is-5 {
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+/* Boutons dans les formations */
+.button.is-link {
+  background-color: #1e3a8a;
+  color: white;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.button.is-link:hover {
+  background-color: #3b82f6;
+  color: white;
+}
+
+/* Sections avec fond clair */
+.section.has-background-light {
+  background-color: #f0f4ff; /* très clair bleu pastel */
+}
+
+/* Texte par défaut */
+body {
+  color: #222;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Video container responsive */
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 */
+  padding-top: 30px;
+  height: 0;
+  overflow: hidden;
+}
+
+.video-container iframe,
+.video-container object,
+.video-container embed {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* styles.css */
+
+/* Navbar */
+.navbar.custom {
+  background-color: #1e3a8a; /* bleu foncé */
+}
+
+.navbar.custom .navbar-item,
+.navbar.custom .navbar-link {
+  color: white;
+  font-weight: 600;
+}
+
+.navbar.custom .navbar-item:hover,
+.navbar.custom .navbar-link:hover,
+.navbar.custom .navbar-item.is-active {
+  background-color: #3b82f6; /* bleu clair au survol */
+  color: white;
+}
+
+/* Burger menu bars color */
+.navbar-burger span {
+  background-color: white;
+}
+
+/* Hero */
+.hero.is-primary {
+  background-color: #3b82f6 !important; /* bleu clair */
+  color: white;
+}
+
+.hero.is-primary .title,
+.hero.is-primary .subtitle {
+  color: white;
+}
+
+/* Boutons */
+.button.is-link {
+  background-color: #1e3a8a;
+  color: white;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.button.is-link:hover {
+  background-color: #3b82f6;
+  color: white;
+}
+
+/* Sections avec fond clair */
+.section.has-background-light {
+  background-color: #f0f4ff; /* très clair bleu pastel */
+}
+
+/* Titres */
+.title.is-4.has-text-centered,
+.subtitle.is-5 {
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+/* Texte par défaut */
+body {
+  color: #222;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  font-family: 'Segoe UI', sans-serif;
+  color: #1e293b;
+}
+
+.navbar.custom {
+  background-color: #0f172a;
+}
+
+.navbar .navbar-item,
+.navbar .navbar-item:focus,
+.navbar .navbar-item:hover {
+  color: #f1f5f9;
+}
+
+.button.is-link {
+  background-color: #2563eb;
+  border-color: transparent;
+  color: #fff;
+}
+
+.button.is-link:hover {
+  background-color: #1d4ed8;
+}
+
+.box {
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}

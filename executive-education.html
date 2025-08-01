@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Executive Education – La Plateforme</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+ <!--Navbar-->
+<nav class="navbar custom" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand ">
+    <a class="navbar-item" href="Accueil.html">
+      <img src="img/logo.png" alt="Logo">
+    </a>
+
+    <a class="navbar-burger" role="button" aria-label="menu" aria-expanded="false" data-target="navbarMenu">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+
+  <div id="navbarMenu" class="navbar-menu">
+    <div class="navbar-start">
+      <a href="Accueil.html" class="navbar-item is-active">Accueil</a>
+      <a href="qui somme nous.html" class="navbar-item">Qui somme-nous</a>
+      <a href="coding-school.html" class="navbar-item">La coding school</a>
+      <a href="cyber-security-school.html" class="navbar-item">Cybersécurité</a>
+      <a href="ai-school.html" class="navbar-item">Ai school</a>
+      <a href="executive-education.html" class="navbar-item">Education</a>
+      <a href="Innovation-Lab.html" class="navbar-item">Innovation lab</a>
+      <a href="contact.html" class="navbar-item">Contact</a>
+    </div>
+  </div>
+</nav>
+<!--Fin Navbar-->
+
+<!-- Hero-->
+<section class="hero is-primary is-bold">
+  <div class="hero-body">
+    <div class="container">
+      <div class="columns is-vcentered is-variable is-8">
+    
+        <div class="column is-6">
+          <h1 class="title">Executive Education</h1>
+          <h2 class="subtitle">
+            Se former tout au long de sa vie : Blockchain, IA, Cloud, UX/UI Design
+          </h2>
+          <button class="button is-light is-medium">Télécharger la brochure</button>
+        </div>
+
+        <!-- Colonne vidéo -->
+        <div class="column is-6">
+          <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/p5rYvJu9AZc?si=CWF-01lYpJ7LklBG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Présentation-->
+<section class="section">
+  <div class="container">
+    <h2 class="title is-4 has-text-centered">
+      Des parcours d'excellence pour cadres & dirigeants
+    </h2>
+    <div class="content">
+      <p>
+        Se former tout au long de sa vie est devenu la clé pour réussir et prendre de la valeur au sein de son entreprise.
+        Nos programmes de haut niveau (Blockchain, IA, Cloud, UX/UI) sont conçus pour accompagner cette transformation.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- formations -->
+<section class="section has-background-light">
+  <div class="container">
+    <h2 class="title is-4 has-text-centered">Nos formations</h2>
+    <div class="columns is-multiline is-centered">
+      
+      <!-- IA -->
+      <div class="column is-one-quarter">
+        <div class="box has-text-centered">
+          <figure class="image is-4by3">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=80" alt="Formation IA">
+          </figure>
+          <h3 class="title is-5">Intelligence Artificielle</h3>
+          <p>1 à 2 jours, programme conçu avec Catalix.</p>
+          <a class="button is-link is-small" href="#">En savoir +</a>
+        </div>
+      </div>
+
+      <!-- Cloud -->
+      <div class="column is-one-quarter">
+        <div class="box has-text-centered">
+          <figure class="image is-4by3">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=400&q=80" alt="Formation Cloud">
+          </figure>
+          <h3 class="title is-5">Cloud (AWS)</h3>
+          <p>2 à 3 jours, en partenariat avec D2SI.</p>
+          <a class="button is-link is-small" href="#">En savoir +</a>
+        </div>
+      </div>
+
+      <!-- UX/UI Design -->
+      <div class="column is-one-quarter">
+        <div class="box has-text-centered">
+          <figure class="image is-4by3">
+            <img src="https://images.unsplash.com/photo-1497493292307-31c376b6e479?auto=format&fit=crop&w=400&q=80" alt="Formation UX/UI">
+          </figure>
+          <h3 class="title is-5">UX/UI Design</h3>
+          <p>1 à 4 jours, dispensés par Le Wagon</p>
+          <a class="button is-link is-small" href="#">En savoir +</a>
+        </div>
+      </div>
+
+      <!-- Blockchain -->
+      <div class="column is-one-quarter">
+        <div class="box has-text-centered">
+          <figure class="image is-4by3">
+            <img src="https://images.unsplash.com/photo-1611262588306-8f1a42b860d9?auto=format&fit=crop&w=400&q=80" alt="Formation Blockchain">
+          </figure>
+          <h3 class="title is-5">Blockchain</h3>
+          <p>1 à 2 jours, avec Chain Accelerator.</p>
+          <a class="button is-link is-small" href="#">En savoir +</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const burger = document.querySelector('.navbar-burger');
+  const menu = document.getElementById(burger.dataset.target);
+
+  burger.addEventListener('click', () => {
+    burger.classList.toggle('is-active');
+    menu.classList.toggle('is-active');
+  });
+});
+</script>
+
+</body>
+</html>

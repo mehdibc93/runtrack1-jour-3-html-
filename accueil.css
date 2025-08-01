@@ -1,0 +1,36 @@
+
+.custom .navbar-link {
+  color: #2c00f2;
+}
+.hero {
+  background-color:#660cb5;
+  color: rgb(255, 255, 255);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.video-sec {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 50px;
+}
+
+.video-sec video {
+  width: 350px;
+  height: 180px;
+  border-radius: 8px;
+  box-shadow: 3px 3px 10px #0000004d;
+  background-color: #000000;
+}
+
+article {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+
+.p align-left{
+    text-align: left;
+}

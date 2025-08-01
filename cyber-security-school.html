@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Institut Sécurité Informatique</title>
+  <style>
+    :root {
+      --couleur-primaire: #2a9d8f;
+      --couleur-secondaire: #e9c46a;
+      --couleur-fond: #f4f1de;
+      --couleur-texte: #264653;
+      --couleur-bouton: #e76f51;
+      --couleur-bouton-hover: #d65a3e;
+      --couleur-navbar: #264653;
+      --couleur-navbar-texte: #f4f1de;
+      --couleur-section-foncee: #264653;
+      --couleur-section-foncee-texte: #f4f1de;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--couleur-fond);
+      color: var(--couleur-texte);
+      margin: 0;
+      padding: 0;
+    }
+
+    nav.navbar {
+      background-color: var(--couleur-navbar);
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    nav.navbar a.navbar-item {
+      color: var(--couleur-navbar-texte);
+      margin-right: 1rem;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+    nav.navbar a.navbar-item.is-active {
+      border-bottom: 2px solid var(--couleur-secondaire);
+      padding-bottom: 0.25rem;
+    }
+    nav.navbar a.navbar-item:hover {
+      color: var(--couleur-secondaire);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--couleur-primaire), var(--couleur-secondaire));
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .hero .title {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+    .hero .subtitle {
+      font-size: 1.5rem;
+      font-style: italic;
+    }
+
+    section.section {
+      padding: 3rem 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .has-text-centered {
+      text-align: center;
+    }
+
+    .info-columns {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: var(--couleur-primaire);
+    }
+
+    .columns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      width: 320px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    }
+    .card-image img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 1.5rem;
+    }
+    .card-content h3 {
+      margin-bottom: 0.75rem;
+      color: var(--couleur-primaire);
+    }
+    .card-content p {
+      font-size: 0.95rem;
+      line-height: 1.4;
+      color: var(--couleur-texte);
+    }
+
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%;
+      padding-top: 25px;
+      height: 0;
+      max-width: 800px;
+      margin: auto;
+    }
+    .video-container iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 10px;
+    }
+
+    .section-dark {
+      background-color: var(--couleur-section-foncee);
+      color: var(--couleur-section-foncee-texte);
+      padding: 3rem 2rem;
+    }
+    .testimonial-box {
+      background-color: rgba(255,255,255,0.1);
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+      font-style: italic;
+      box-shadow: inset 0 0 10px rgba(255,255,255,0.2);
+    }
+    .testimonial-box p:last-child {
+      text-align: right;
+      font-weight: 700;
+      margin-top: 0.75rem;
+      font-style: normal;
+    }
+
+    .button-primary {
+      background-color: var(--couleur-bouton);
+      color: white;
+      padding: 1rem 2rem;
+      font-size: 1.3rem;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+      font-weight: 600;
+    }
+    .button-primary:hover {
+      background-color: var(--couleur-bouton-hover);
+    }
+
+    @media (max-width: 768px) {
+      .info-columns {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+      .columns {
+        flex-direction: column;
+        align-items: center;
+      }
+      .card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div>
+    <a href="Accueil.html" class="navbar-item">
+      <img src="img/logo.png" alt="Logo Institut" style="height:40px;" />
+    </a>
+    <a href="Accueil.html" class="navbar-item is-active">Accueil</a>
+    <a href="qui somme nous.html" class="navbar-item">À propos</a>
+    <a href="coding-school.html" class="navbar-item">Coding School</a>
+    <a href="cyber-security-school.html" class="navbar-item">Cybersécurité</a>
+    <a href="ai-school.html" class="navbar-item">IA & Data</a>
+    <a href="executive-education.html" class="navbar-item">Formation Continue</a>
+    <a href="innovation-lab.html" class="navbar-item">Innovation Lab</a>
+    <a href="contact.html" class="navbar-item">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1 class="title">Institut Sécurité Informatique</h1>
+  <p class="subtitle">Formez-vous aux métiers d’avenir dans la cybersécurité</p>
+</section>
+
+<section class="section has-text-centered">
+  <div class="info-columns">
+    <div><strong>Durée :</strong> 1 à 3 ans</div>
+    <div><strong>Sites :</strong> Marseille & Paris-La Défense</div>
+    <div><strong>Modalité :</strong> Alternance</div>
+    <div><strong>Coût :</strong> Gratuit + rémunération</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="title is-3 has-text-centered" style="color: var(--couleur-primaire);">Formations proposées</h2>
+  <div class="columns">
+
+    <div class="card">
+      <div class="card-image">
+        <img src="https://source.unsplash.com/400x300/?programming,security" alt="Développeur sécurité" />
+      </div>
+      <div class="card-content">
+        <h3>Développeur Sécurité</h3>
+        <p>Devenez développeur avec une expertise en cybersécurité. (Bac+3, 1 an, alternance)</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-image">
+        <img src="https://source.unsplash.com/400x300/?networking,cybersecurity" alt="Admin sécurité" />
+      </div>
+      <div class="card-content">
+        <h3>Admin Réseaux Sécurisés</h3>
+        <p>Assurez la protection des systèmes et réseaux d'entreprise. (Bac+3)</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-image">
+        <img src="https://source.unsplash.com/400x300/?data,privacy" alt="DPO" />
+      </div>
+      <div class="card-content">
+        <h3>Data Protection Officer</h3>
+        <p>Maîtrisez les enjeux juridiques et techniques du RGPD. (MSc Bac+5)</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section has-text-centered">
+  <h2 style="color: var(--couleur-primaire);">Vidéo de présentation</h2>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/O-TRTsGEHSQ" allowfullscreen></iframe>
+  </div>
+</section>
+
+<section class="section">
+  <h2 style="color: var(--couleur-primaire);">Pourquoi la cybersécurité ?</h2>
+  <p>La sécurité numérique est aujourd’hui une priorité stratégique. Nos formations répondent aux besoins croissants en experts capables de prévenir et contrer les cyberattaques.</p>
+  <p>Rejoignez une filière en forte demande et contribuez à un avenir numérique plus sûr.</p>
+</section>
+
+<section class="section-dark">
+  <h2 class="has-text-centered">Témoignages</h2>
+  <div class="testimonial-box">
+    <p>« La confiance accordée par l’école dans les projets est très motivante. »</p>
+    <p>— Sofiane, étudiant en 2e année</p>
+  </div>
+  <div class="testimonial-box">
+    <p>« Un encadrement de qualité avec des professionnels du secteur. »</p>
+    <p>— Raphaël, MSc Cybersécurité</p>
+  </div>
+</section>
+
+<section class="section has-text-centered">
+  <a href="candidature.html" class="button-primary">Postuler maintenant</a>
+</section>
+
+</body>
+</html>
